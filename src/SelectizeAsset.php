@@ -16,7 +16,7 @@ use yii\web\AssetBundle;
  */
 class SelectizeAsset extends AssetBundle
 {
-    public $sourcePath = '@npm/selectize--selectize/dist';
+    public $sourcePath = '@bower/selectize/dist';
 
     public $css = [
         'css/selectize.css',
